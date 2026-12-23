@@ -16,13 +16,13 @@
     "lint:ci": "biome check ."
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.9",
-    "@types/chrome": "^0.2.6",
-    "@vitest/coverage-v8": "^4.1.11",
+    "@biomejs/biome": "^2.6.11",
+    "@types/chrome": "^0.3.10",
+    "@vitest/coverage-v8": "^4.1.12",
     "esbuild": "^0.28.2",
-    "jsdom": "^29.1.1",
+    "jsdom": "^31.3.0",
     "onnxruntime-web": "1.26.0-dev.20260416-b7804b056c",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vitest": "^4.1.8"
   },
   "dependencies": {
